@@ -1,0 +1,10 @@
+{
+  "id": 1,
+  "nombre": "Estructura techo bodega A",
+  "fechaInicio": "2025-10-20",
+  "fechaFin": "2025-11-05",
+  "responsable": "Flaco",
+  "avance": 65,
+  "estado": "En progreso",
+  "observaciones": "Esperando entrega de perfiles 2x2"
+}

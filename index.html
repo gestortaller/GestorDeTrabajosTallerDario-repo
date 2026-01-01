@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestor de Proyectos y Materiales - Taller de Dario</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Gestor de Proyectos y Materiales</h1>
+  </header>
+
+  <nav>
+    <button id="btnProyectos" class="activo">Proyectos</button>
+    <button id="btnMateriales">Materiales</button>
+  </nav>
+
+  <main>
+    <!-- Sección de proyectos -->
+    <section id="seccionProyectos" class="visible">
+      <h2>Proyectos en Ejecución</h2>
+      <button class="agregar" id="agregarProyecto">+ Agregar Proyecto</button>
+
+      <table id="tablaProyectos">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Inicio</th>
+            <th>Fin</th>
+            <th>Responsable</th>
+            <th>Avance (%)</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Sección de materiales -->
+    <section id="seccionMateriales" class="oculto">
+      <h2>Inventario de Materiales</h2>
+      <button class="agregar" id="agregarMaterial">+ Agregar Material</button>
+
+      <table id="tablaMateriales">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Tipo</th>
+            <th>Medida</th>
+            <th>Cantidad</th>
+            <th>Ubicación</th>
+            <th>Proyecto Asignado</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Modal para agregar/editar -->
+  <div id="modal" class="modal oculto">
+    <div class="modal-contenido">
+      <h3 id="modalTitulo"></h3>
+      <form id="formulario"></form>
+      <div class="acciones-modal">
+        <button id="guardarBtn">Guardar</button>
+        <button id="cancelarBtn">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

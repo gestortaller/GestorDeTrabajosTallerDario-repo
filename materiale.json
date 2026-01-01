@@ -1,0 +1,10 @@
+{
+  "id": 1,
+  "nombre": "Tubo cuadrado",
+  "tipo": "2x2",
+  "medida": "6 metros",
+  "cantidad": 12,
+  "ubicacion": "Estante 3",
+  "proyectoAsignado": "Estructura techo bodega A",
+  "estado": "Disponible"
+}

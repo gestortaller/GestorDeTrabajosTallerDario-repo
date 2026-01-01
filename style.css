@@ -1,0 +1,222 @@
+/* ======== ESTILOS GENERALES ======== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #f5f6fa;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ======== ENCABEZADO ======== */
+header {
+  background-color: #2f3640;
+  color: #f5f6fa;
+  padding: 1rem;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* ======== NAVEGACIÓN ======== */
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: #dcdde1;
+  padding: 0.5rem;
+  gap: 1rem;
+}
+
+nav button {
+  background-color: #718093;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+}
+
+nav button:hover {
+  background-color: #40739e;
+}
+
+nav button.activo {
+  background-color: #273c75;
+}
+
+/* ======== CONTENIDO PRINCIPAL ======== */
+main {
+  flex: 1;
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 1rem;
+  color: #2f3640;
+}
+
+/* ======== BOTONES ======== */
+.agregar {
+  background-color: #44bd32;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.agregar:hover {
+  background-color: #4cd137;
+}
+
+/* ======== TABLAS ======== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  text-align: left;
+  padding: 0.8rem;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #718093;
+  color: white;
+}
+
+tr:hover {
+  background-color: #f1f2f6;
+}
+
+td button {
+  border: none;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin: 0 3px;
+}
+
+td button.editar {
+  background-color: #e1b12c;
+  color: white;
+}
+
+td button.eliminar {
+  background-color: #c23616;
+  color: white;
+}
+
+/* ======== SECCIONES ======== */
+.oculto {
+  display: none;
+}
+
+.visible {
+  display: block;
+}
+
+/* ======== MODAL ======== */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  /* No definimos display aquí */
+}
+
+.modal.visible {
+  display: flex;
+}
+
+.modal.oculto {
+  display: none;
+}
+
+
+.modal-contenido {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+}
+
+.modal-contenido h3 {
+  margin-bottom: 1rem;
+  color: #050a16;
+  text-align: center;
+}
+
+.modal-contenido form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.modal-contenido input, 
+.modal-contenido select, 
+.modal-contenido textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.acciones-modal {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+#guardarBtn {
+  background-color: #44bd32;
+  color: white;
+}
+
+#cancelarBtn {
+  background-color: #c23616;
+  color: white;
+}
+
+#guardarBtn, #cancelarBtn {
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#guardarBtn:hover {
+  background-color: #4cd137;
+}
+
+#cancelarBtn:hover {
+  background-color: #e84118;
+}
